@@ -32,12 +32,18 @@ jobs:
       # 予約するのは semver の patch と minor、それに nix の flake input の更新。
       # nix の更新は rev の差し替えで、fetch-metadata の update-type が空になる。
       # nix でも update-type が付けば上の semver の判定に従い、major は手動のまま
+      #
+      # mpremote、pyserial、mpy-cross は外す。CI は実機に繋がないので、実機での動きを手で確かめてからマージする。
+      # dependency-names は「, 」区切り。types-pyserial を巻き込まないよう、前後の区切りごと照合する
       - name: Decide
         id: decide
         if: >-
-          steps.metadata.outputs.update-type == 'version-update:semver-patch'
+          !contains(format(', {0},', steps.metadata.outputs.dependency-names), ', mpremote,')
+          && !contains(format(', {0},', steps.metadata.outputs.dependency-names), ', pyserial,')
+          && !contains(format(', {0},', steps.metadata.outputs.dependency-names), ', mpy-cross,')
+          && (steps.metadata.outputs.update-type == 'version-update:semver-patch'
           || steps.metadata.outputs.update-type == 'version-update:semver-minor'
-          || (steps.metadata.outputs.package-ecosystem == 'nix' && steps.metadata.outputs.update-type == '')
+          || (steps.metadata.outputs.package-ecosystem == 'nix' && steps.metadata.outputs.update-type == ''))
         run: echo "eligible=true" >> "$GITHUB_OUTPUT"
 
       # GITHUB_TOKEN でマージすると main への push で CI が起動しないので、
