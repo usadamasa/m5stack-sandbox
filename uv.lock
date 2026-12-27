@@ -103,7 +103,7 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-dev = [{ name = "types-pyserial", specifier = ">=3.5.0.20261122" }]
+dev = [{ name = "types-pyserial", specifier = ">=3.5.0.20261223" }]
 
 [[package]]
 name = "buddy-host-mcp"
@@ -1022,11 +1022,11 @@ wheels = [
 
 [[package]]
 name = "types-pyserial"
-version = "3.5.0.20261122"
+version = "3.5.0.20261223"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ef/33/d2a57483263b3b489a1fb47999ac11f5e8b359a3ac92df83a4bfe2587e15/types_pyserial-3.5.0.20261122.tar.gz", hash = "sha256:3dda8073bfe40778ab4b10374a99a25a89d4a20d255e27052479e46e1de82138", size = 21395, upload-time = "2026-11-22T08:59:48.07Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8d/30/b8734f05ea0284cc3a58d0b87aef117f984e7ed1d6e5699255dd64dc9b4e/types_pyserial-3.5.0.20261223.tar.gz", hash = "sha256:90fe150419d6cfe41dbee20ca6dd3a3ebacfc8f6da582b2be107c07afb310885", size = 21525, upload-time = "2026-12-23T07:58:26.726Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/59/10/99a78beb57b5ad88e33a3dbafeecc3e9811b982be09a0234c602e4aeaa97/types_pyserial-3.5.0.20261122-py3-none-any.whl", hash = "sha256:26c96c7c4c3b0a4bb50f75bb1247c9115d3ea603783b2e3664964c5dcbab205f", size = 25454, upload-time = "2026-11-22T08:59:47.259Z" },
+    { url = "https://files.pythonhosted.org/packages/16/eb/9c9039de19d4cfb2b4b0027f01c66cb10cc364ff6cc8b96b8eb3bc392950/types_pyserial-3.5.0.20261223-py3-none-any.whl", hash = "sha256:22afbe8752830e24f1a1ee010bc1cea849affcacc2c07bf26772343d63025e54", size = 25391, upload-time = "2026-12-23T07:58:25.821Z" },
 ]
 
 [[package]]
