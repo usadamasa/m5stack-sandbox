@@ -11,6 +11,7 @@ workflows:
         - 'usadamasa/gh-manage@main'
     '.github/workflows/dependabot-auto-merge.yaml':
         - 'dependabot/fetch-metadata@v3.1.0'
+    '.github/workflows/pr-labels.yaml': []
 dependencies:
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'

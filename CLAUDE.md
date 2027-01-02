@@ -36,6 +36,11 @@ working tree の編集が届かない。
 merge commit だけが有効で、squash と rebase はリポジトリ設定で無効。`gh pr merge <n> --merge` を使う
 (`--squash` は `Squash merges are not allowed on this repository` で失敗する)。
 
+## PR のラベル
+
+- PR の本文に、閉じる issue を `Closes #N` で 1 行ずつ書く。pr-labels workflow が issue の種類のラベルを PR へ写す。
+- issue を閉じない PR は、`gh pr create --label` で種類のラベルを付けて作る。選び方は `github-ops:labeling-github-issues` skill。
+
 ## コマンド
 
 ```bash
